@@ -13,6 +13,6 @@ void main() {//Default test file
         IO.print("Enter any number: ");
         int num = scanner.nextInt();
 
-        toolBox.factorial(num);
+        IO.println(toolBox.isPrime(num));
     }
 }
