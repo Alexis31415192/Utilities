@@ -1,6 +1,6 @@
 package Tools;
 
-public class ToolBox {
+public class ToolBox {//Useful methods
 
     public ToolBox(){}
 

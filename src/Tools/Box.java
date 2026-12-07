@@ -1,6 +1,6 @@
 package Tools;
 
-public class Box<T> {
+public class Box<T> {//Simple generic uses
 
     private T item;
 
