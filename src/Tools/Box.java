@@ -4,13 +4,8 @@ public class Box<T> {//Simple generic uses
 
     private T item;
 
-    public T getItem(){
+    public T getItem() {return this.item;}
 
-        return this.item;
-    }
+    public void setItem(T item) {this.item = item;}
 
-    public void setItem(T item){
-
-        this.item = item;
-    }
 }
