@@ -1,4 +1,4 @@
-package Tools;
+package com.reevtek.tools;
 
 public class ToolBox {//Useful methods
 
@@ -21,7 +21,7 @@ public class ToolBox {//Useful methods
 
     }
 
-    public int fibonacci(int start, int repeat) throws InterruptedException{
+    public int fibonacci(int start, int repeat) {
 
         int prev = 0;
         int curr = start;

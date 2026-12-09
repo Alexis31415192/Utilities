@@ -1,4 +1,4 @@
-package Tools;
+package com.reevtek.tools;
 
 public class Box<T> {//Simple generic uses
 

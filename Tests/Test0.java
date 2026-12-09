@@ -1,43 +1,38 @@
-import Tools.ToolBox;
+import com.reevtek.tools.ToolBox;
 
-import java.util.Scanner;
+void main(){//Default test file
 
-public class Test0 {
+    ToolBox toolBox = new ToolBox();
 
-    public static void main(String[] args) throws InterruptedException {//Default test file
+    Scanner scanner = new Scanner(System.in);
 
-        ToolBox toolBox = new ToolBox();
+    IO.println("This is a demo!\n");
+    IO.print("Please enter a calculator (factorial, primeNumber, Fibonacci): ");
+    String calculator = scanner.nextLine();
 
-        Scanner scanner = new Scanner(System.in);
+    switch (calculator) {
 
-        IO.println("This is a demo!\n");
-        System.out.print("Please enter a calculator (factorial, primeNumber, Fibonacci): ");
-        String calculator = scanner.nextLine();
+        case "factorial" -> {
+            IO.print("Enter any number: ");
+            int num = scanner.nextInt();
 
-        switch (calculator) {
-
-            case "factorial" -> {
-                IO.print("Enter any number: ");
-                int num = scanner.nextInt();
-
-                System.out.println(toolBox.factorial(num));
-            }
-
-            case "primeNumber" -> {
-                IO.print("Enter any number: ");
-                int num = scanner.nextInt();
-
-                System.out.println(toolBox.isPrime(num));
-            }
-
-            case "Fibonacci" -> {
-                IO.print("Enter any number: ");
-                int num = scanner.nextInt();
-
-                System.out.println(toolBox.fibonacci(1, num));
-            }
-
-            default -> throw new RuntimeException("Unknown calculator");
+            IO.println(toolBox.factorial(num));
         }
+
+        case "primeNumber" -> {
+            IO.print("Enter any number: ");
+            int num = scanner.nextInt();
+
+            IO.println(toolBox.isPrime(num));
+        }
+
+        case "Fibonacci" -> {
+            IO.print("Enter any number: ");
+            int num = scanner.nextInt();
+
+            IO.println(toolBox.fibonacci(1, num));
+        }
+
+        default -> throw new RuntimeException("Unknown calculator");
     }
 }
