@@ -1,12 +1,16 @@
-import com.reevtek.tools.ToolBox;
+import com.reevtek.tools.*;
 
 void main(){//Default test file
 
-    ToolBox toolBox = new ToolBox();
+    Box<String> box = new Box<>();
+
+    box.setItem("This is a Demo\n");
+    IO.println(box.getItem());
+
+    MathUtils mathUtils = new MathUtils();
 
     Scanner scanner = new Scanner(System.in);
 
-    IO.println("This is a demo!\n");
     IO.print("Please enter a calculator (factorial, primeNumber, Fibonacci): ");
     String calculator = scanner.nextLine();
 
@@ -16,21 +20,21 @@ void main(){//Default test file
             IO.print("Enter any number: ");
             int num = scanner.nextInt();
 
-            IO.println(toolBox.factorial(num));
+            IO.println(mathUtils.factorial(num));
         }
 
         case "primeNumber" -> {
             IO.print("Enter any number: ");
             int num = scanner.nextInt();
 
-            IO.println(toolBox.isPrime(num));
+            IO.println(mathUtils.isPrime(num));
         }
 
         case "Fibonacci" -> {
             IO.print("Enter any number: ");
             int num = scanner.nextInt();
 
-            IO.println(toolBox.fibonacci(1, num));
+            IO.println(mathUtils.fibonacci(1, num));
         }
 
         default -> throw new RuntimeException("Unknown calculator");
