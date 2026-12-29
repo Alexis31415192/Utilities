@@ -1,17 +1,17 @@
 package com.reevtek.tools;
 
-public class MathUtils {//Useful methods
+public class MathUtils {//Useful math method collection
 
-    public MathUtils(){}
+    private MathUtils(){}//Avoids instantiation
 
-    public int factorial(int n){//factorial method
+    public static int factorial(int n){//factorial method
 
         for(int i = n - 1; i > 1; i--) n *= i;
 
         return n;
     }
 
-    public boolean isPrime(int n){
+    public static boolean isPrime(int n){
 
         double result = Math.floor(Math.pow(Math.cos(Math.PI * ((double) (factorial(n - 1) + 1) / n)), 2));//This was hard bruv
 
@@ -21,7 +21,7 @@ public class MathUtils {//Useful methods
 
     }
 
-    public int fibonacci(int start, int repeat) {
+    public static int fibonacci(int start, int repeat) {//Fibonacci calculator
 
         int prev = 0;
         int curr = start;
@@ -37,7 +37,7 @@ public class MathUtils {//Useful methods
         return curr;
     }
 
-    public double average(int ... inputs){
+    public static double average(int ... inputs){//Averager
 
         int sum = 0;
 
