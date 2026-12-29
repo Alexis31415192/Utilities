@@ -29,11 +29,4 @@ public class ToolBox {//Misc utilities
 
         return str;
     }
-
-    static void main() {
-
-        Scanner scanner = new Scanner(System.in);
-
-        IO.println(reverse(scanner.nextLine()));
-    }
 }
