@@ -20,13 +20,13 @@ public class ToolBox {//Misc utilities
 
     public static String reverse(String s) {
 
-        String str = "";
+        StringBuilder str = new StringBuilder();
 
         for (int i = s.length() - 1; i >= 0; i--) {
 
-            str += s.charAt(i);
+            str.append(s.charAt(i));
         }
 
-        return str;
+        return str.toString();
     }
 }
