@@ -16,6 +16,8 @@ public class ToolBox {//Misc utilities
 
                 IO.println(randMatrix(input));
             }
+
+            default -> throw new IllegalArgumentException("Invalid argument");
         }
     }
 
