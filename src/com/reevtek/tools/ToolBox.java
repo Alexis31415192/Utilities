@@ -43,7 +43,7 @@ public class ToolBox {//Misc utilities
 
             for (int j = 0; j < (sizeLim[1] * Math.random()); j++) {
 
-                matrix.append((100 * Math.random())).append((100 * Math.random()));
+                matrix.append((100 * Math.random()));
             }
 
             matrix.append("\n");
