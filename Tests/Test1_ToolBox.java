@@ -25,12 +25,12 @@ void main() {
             case "Y" -> {IO.print("Add separator: ");
                          String separator = scanner.nextLine();
 
-                         ToolBox.matrixPrinter(rows, columns, symbol, separator);
+                         ToolBox.matrixPrinter(rows, columns, symbol, separator, "Custom");
             }
 
-            case "N" -> ToolBox.matrixPrinter(rows, columns, symbol, "");
+            case "N" -> ToolBox.matrixPrinter(rows, columns, symbol, "", "Custom");
 
-            case "S" -> ToolBox.matrixPrinter(rows, columns, symbol, " ");
+            case "S" -> ToolBox.matrixPrinter(rows, columns, symbol, " ", "Custom");
         }
     }
 }

@@ -4,15 +4,18 @@ public class ToolBox {//Misc utilities
 
     private ToolBox() {}//Avoids instantiation
 
-    public static void matrixPrinter(int rows, int columns, char symbol, String separator) {//Generates a cool matrix :3
+    public static void matrixPrinter(int rows, int columns, char symbol, String separator, String matrixType) {//Prints a cool matrix :3
 
-        for (int i = 0; i < rows; i++) {
+        switch(matrixType) {
 
-            for (int j = 0; j < columns; j++) {
+            case "Custom" -> IO.println(matrixGen(rows, columns, symbol, separator));
 
-                IO.print(symbol + separator);
+            case "Random" -> {
+
+                int[] input = {rows, columns};
+
+                IO.println(randMatrix(input));
             }
-            IO.println();
         }
     }
 
@@ -26,6 +29,23 @@ public class ToolBox {//Misc utilities
 
                 matrix.append(symbol).append(separator);
             }
+            matrix.append("\n");
+        }
+
+        return matrix.toString();
+    }
+
+    public static String randMatrix(int[] sizeLim){//Generates a random matrix (Good for data training for AI, I guess)
+
+        StringBuilder matrix = new StringBuilder();
+
+        for (int i = 0; i < (sizeLim[0] * Math.random()); i++) {
+
+            for (int j = 0; j < (sizeLim[1] * Math.random()); j++) {
+
+                matrix.append((100 * Math.random())).append((100 * Math.random()));
+            }
+
             matrix.append("\n");
         }
 
