@@ -1,12 +1,10 @@
 package com.reevtek.tools;
 
-import java.util.Scanner;
-
 public class ToolBox {//Misc utilities
 
     private ToolBox() {}//Avoids instantiation
 
-    public static void matrixGen(int rows, int columns, char symbol, String separator) {//Generates a cool matrix :3
+    public static void matrixPrinter(int rows, int columns, char symbol, String separator) {//Generates a cool matrix :3
 
         for (int i = 0; i < rows; i++) {
 
@@ -16,6 +14,22 @@ public class ToolBox {//Misc utilities
             }
             IO.println();
         }
+    }
+
+    public static String matrixGen(int rows, int columns, char symbol, String separator) {//Generates a cool matrix :3
+
+        StringBuilder matrix = new StringBuilder();
+
+        for (int i = 0; i < rows; i++) {
+
+            for (int j = 0; j < columns; j++) {
+
+                matrix.append(symbol).append(separator);
+            }
+            matrix.append("\n");
+        }
+
+        return matrix.toString();
     }
 
     public static String reverse(String s) {
